@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.1.1] - 2026-12-11
+
+### Added
+- Plugin icon (`.claude-plugin/icon.png`, source in `assets/icon.svg`).
+- README section "What it runs and what it reads", disclosing every command
+  the skill runs and that no data leaves your machine except calls to GitHub.
+
 ## [0.1.0] - 2026-12-11
 
 ### Added

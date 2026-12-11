@@ -1,6 +1,12 @@
 {
   "name": "work-today-skill",
-  "owner": { "name": "sandeepmaity09", "url": "https://github.com/sandeepmaity09" },
+  "owner": {
+    "name": "sandeepmaity09",
+    "url": "https://github.com/sandeepmaity09"
+  },
+  "metadata": {
+    "description": "work-today: a ranked, read-only plan for today from your repo's open GitHub issues."
+  },
   "plugins": [
     {
       "name": "work-today",

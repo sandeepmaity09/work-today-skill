@@ -35,6 +35,25 @@ Next up: #73, #78, #90
 Open 52 · overdue 1 · bugs 6 · stories 21 · tech debt 9 · ops 12 · decisions 4
 ```
 
+## What it runs and what it reads
+
+When you run the skill, Claude runs one bundled script on your machine:
+`python3 skills/work-today/scripts/work_today.py`. Python's standard library is all it needs, so it
+downloads and installs nothing. The script runs only these commands:
+
+| Command | Why | What it reads |
+|---|---|---|
+| `gh repo view --json nameWithOwner` | Find which GitHub repo you are in | The repo's `owner/name` |
+| `gh api graphql` (read-only query) | Fetch the open issues, 100 per page | For each open issue: number, title, URL, labels, milestone (title and due date), and its Project field values (Status, Priority, Size, Owner action, Target, Week). It also reads the titles and numbers of the Projects linked to the repo. |
+
+- **Data stays local.** The script talks only to GitHub's API (`api.github.com`), through your own
+  `gh` login. It sends nothing to any other server, has no telemetry, and writes no files. The
+  results go only into your Claude Code session.
+- **Read-only.** The query has no mutations, so the skill can't create, edit, close, label or move
+  anything.
+- **Permissions.** The skill pre-approves only that one script, so Claude can run it without a
+  prompt. Everything else follows your normal Claude Code permissions.
+
 ## Requirements
 
 - [Claude Code](https://code.claude.com)
@@ -162,11 +181,6 @@ Projects, the one linked to the repo wins.
 | mentions a missing scope or `project` | `gh auth refresh -s read:project` |
 | `/work-today` not found | Restart Claude Code after installing; with a plugin, try `/work-today:work-today` |
 
-## Privacy
-
-The script talks only to GitHub, through your own `gh` login. It sends nothing anywhere else and
-stores nothing. The only commands it runs are `gh repo view` and read-only `gh api graphql` queries.
-
 ## Development
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Quick start:
@@ -180,7 +194,8 @@ claude plugin validate .
 Layout:
 
 ```
-.claude-plugin/           plugin.json and marketplace.json
+.claude-plugin/           plugin.json, marketplace.json and icon.png
+assets/icon.svg           icon source
 skills/work-today/        SKILL.md (render rules) and scripts/work_today.py (fetch, rank, JSON)
 tests/                    offline unit tests and GraphQL fixtures
 docs/DESIGN.md            goals, non-goals and design decisions

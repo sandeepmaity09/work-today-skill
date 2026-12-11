@@ -1,7 +1,7 @@
 # Tooling config only: work-today has no runtime dependencies (Python 3.10+ stdlib).
 [project]
 name = "work-today-skill"
-version = "0.1.0"
+version = "0.1.1"
 description = "Claude Code skill: a ranked one-day plan from a repo's open GitHub issues"
 requires-python = ">=3.10"
 license = "MIT"
