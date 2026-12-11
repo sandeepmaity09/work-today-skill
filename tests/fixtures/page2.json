@@ -1,0 +1,8 @@
+{"data": {"repository": {
+  "projectsV2": {"nodes": [{"number": 2, "title": "Team Board"}]},
+  "issues": {"totalCount": 8,
+    "pageInfo": {"hasNextPage": false, "endCursor": "C2"},
+    "nodes": [{"number": 90, "title": "P0 bug no date", "url": "https://github.com/x/y/issues/90",
+      "labels": {"nodes": [{"name": "type:bug"}, {"name": "priority:p0"}]},
+      "milestone": null,
+      "projectItems": {"nodes": []}}]}}}}

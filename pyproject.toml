@@ -1,0 +1,18 @@
+# Tooling config only: work-today has no runtime dependencies (Python 3.10+ stdlib).
+[project]
+name = "work-today-skill"
+version = "0.1.0"
+description = "Claude Code skill: a ranked one-day plan from a repo's open GitHub issues"
+requires-python = ">=3.10"
+license = "MIT"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+# The GraphQL query string has long fragment lines that read better unwrapped.
+"skills/work-today/scripts/work_today.py" = ["E501"]

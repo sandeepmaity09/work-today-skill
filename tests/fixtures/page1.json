@@ -1,0 +1,319 @@
+{
+  "data": {
+    "repository": {
+      "projectsV2": {
+        "nodes": [
+          {
+            "number": 2,
+            "title": "Team Board"
+          }
+        ]
+      },
+      "issues": {
+        "pageInfo": {
+          "hasNextPage": true,
+          "endCursor": "C1"
+        },
+        "nodes": [
+          {
+            "number": 10,
+            "title": "Untriaged idea",
+            "url": "https://github.com/x/y/issues/10",
+            "labels": {
+              "nodes": []
+            },
+            "milestone": null,
+            "projectItems": {
+              "nodes": []
+            }
+          },
+          {
+            "number": 42,
+            "title": "Verify staging",
+            "url": "https://github.com/x/y/issues/42",
+            "labels": {
+              "nodes": [
+                {
+                  "name": "type:ops"
+                },
+                {
+                  "name": "priority:p0"
+                },
+                {
+                  "name": "size:s"
+                }
+              ]
+            },
+            "milestone": {
+              "title": "Sprint 12 · beta",
+              "dueOn": "2026-12-12T00:00:00Z"
+            },
+            "projectItems": {
+              "nodes": [
+                {
+                  "project": {
+                    "number": 2,
+                    "title": "Team Board"
+                  },
+                  "fieldValues": {
+                    "nodes": [
+                      {},
+                      {
+                        "name": "Ready",
+                        "field": {
+                          "name": "Status"
+                        }
+                      },
+                      {
+                        "name": "P0",
+                        "field": {
+                          "name": "Priority"
+                        }
+                      },
+                      {
+                        "name": "S",
+                        "field": {
+                          "name": "Size"
+                        }
+                      },
+                      {
+                        "name": "Claude",
+                        "field": {
+                          "name": "Owner action"
+                        }
+                      },
+                      {}
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "number": 50,
+            "title": "Fix login bug",
+            "url": "https://github.com/x/y/issues/50",
+            "labels": {
+              "nodes": [
+                {
+                  "name": "type:bug"
+                }
+              ]
+            },
+            "milestone": null,
+            "projectItems": {
+              "nodes": [
+                {
+                  "project": {
+                    "number": 9,
+                    "title": "Other"
+                  },
+                  "fieldValues": {
+                    "nodes": [
+                      {
+                        "name": "P0",
+                        "field": {
+                          "name": "Priority"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "project": {
+                    "number": 2,
+                    "title": "Team Board"
+                  },
+                  "fieldValues": {
+                    "nodes": [
+                      {
+                        "name": "Ready",
+                        "field": {
+                          "name": "Status"
+                        }
+                      },
+                      {
+                        "name": "P1",
+                        "field": {
+                          "name": "Priority"
+                        }
+                      },
+                      {
+                        "name": "XS",
+                        "field": {
+                          "name": "Size"
+                        }
+                      },
+                      {
+                        "date": "2026-12-20",
+                        "field": {
+                          "name": "Target"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "number": 60,
+            "title": "Build dashboard",
+            "url": "https://github.com/x/y/issues/60",
+            "labels": {
+              "nodes": [
+                {
+                  "name": "type:feature"
+                }
+              ]
+            },
+            "milestone": null,
+            "projectItems": {
+              "nodes": [
+                {
+                  "project": {
+                    "number": 2,
+                    "title": "Team Board"
+                  },
+                  "fieldValues": {
+                    "nodes": [
+                      {
+                        "name": "In progress",
+                        "field": {
+                          "name": "Status"
+                        }
+                      },
+                      {
+                        "name": "M",
+                        "field": {
+                          "name": "Size"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "number": 61,
+            "title": "Bump deps",
+            "url": "https://github.com/x/y/issues/61",
+            "labels": {
+              "nodes": [
+                {
+                  "name": "type:chore"
+                },
+                {
+                  "name": "blocked"
+                }
+              ]
+            },
+            "milestone": null,
+            "projectItems": {
+              "nodes": [
+                {
+                  "project": {
+                    "number": 2,
+                    "title": "Team Board"
+                  },
+                  "fieldValues": {
+                    "nodes": [
+                      {
+                        "name": "Ready",
+                        "field": {
+                          "name": "Status"
+                        }
+                      },
+                      {
+                        "name": "P0",
+                        "field": {
+                          "name": "Priority"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "number": 70,
+            "title": "Choose DNS provider",
+            "url": "https://github.com/x/y/issues/70",
+            "labels": {
+              "nodes": [
+                {
+                  "name": "type:decision"
+                },
+                {
+                  "name": "needs-owner"
+                },
+                {
+                  "name": "priority:p1"
+                }
+              ]
+            },
+            "milestone": null,
+            "projectItems": {
+              "nodes": []
+            }
+          },
+          {
+            "number": 80,
+            "title": "Add RSS feed",
+            "url": "https://github.com/x/y/issues/80",
+            "labels": {
+              "nodes": [
+                {
+                  "name": "type:feature"
+                }
+              ]
+            },
+            "milestone": null,
+            "projectItems": {
+              "nodes": [
+                {
+                  "project": {
+                    "number": 2,
+                    "title": "Team Board"
+                  },
+                  "fieldValues": {
+                    "nodes": [
+                      {
+                        "name": "Ready",
+                        "field": {
+                          "name": "Status"
+                        }
+                      },
+                      {
+                        "name": "P2",
+                        "field": {
+                          "name": "Priority"
+                        }
+                      },
+                      {
+                        "name": "L",
+                        "field": {
+                          "name": "Size"
+                        }
+                      },
+                      {
+                        "title": "Week 50",
+                        "startDate": "2026-12-07",
+                        "duration": 7,
+                        "field": {
+                          "name": "Week"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

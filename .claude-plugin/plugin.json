@@ -1,0 +1,10 @@
+{
+  "name": "work-today",
+  "version": "0.1.0",
+  "description": "What should I pick up next? A ranked, one-screen plan for today from the current repo's open GitHub issues, milestones and Project fields. Read-only.",
+  "author": { "name": "sandeepmaity09", "url": "https://github.com/sandeepmaity09" },
+  "homepage": "https://github.com/sandeepmaity09/work-today-skill",
+  "repository": "https://github.com/sandeepmaity09/work-today-skill",
+  "license": "MIT",
+  "keywords": ["github", "issues", "planning", "triage", "projects"]
+}
